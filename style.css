@@ -140,6 +140,10 @@ canvas#output_canvas {
     padding: 2px;
     bottom: 40%;
   }
+  .text-preview {
+    width: max-content;
+    max-width: calc(100vw - 80px);
+  }
   .key {
     font-size: 12px;
     padding: 4px 6px;
@@ -166,24 +170,46 @@ canvas#output_canvas {
     max-width: 100vw;
     padding: 1px;
     bottom: 45%;
+    box-sizing: border-box;
   }
   .key {
-    font-size: 9px;
-    padding: 2px 3px;
-    min-width: 10px;
-    max-width: 18px;
+    font-size: 12px;
+    padding: 4px 0;
+    width: calc(9.5vw - 8px);
+    min-width: 0;
+    max-width: none;
   }
   .key.space {
-    width: 60vw;
-    min-width: 20px;
-    max-width: 100vw;
-    font-size: 10px;
+    width: 48vw;
+    min-width: 0;
+    max-width: none;
+    font-size: 14px;
   }
   .key.enter {
-    width: 8vw;
-    min-width: 12px;
-    max-width: 20px;
-    font-size: 9px;
+    width: calc(15vw - 10px);
+    min-width: 0;
+    max-width: none;
+    font-size: 12px;
+  }
+}
+
+/* Phones held sideways: the screen is too short for the full-size keys */
+@media (orientation: landscape) and (max-height: 500px) and (pointer: coarse) {
+  .keyboard {
+    padding: 6px;
+  }
+  .key {
+    font-size: 12px;
+    padding: 4px 6px;
+    min-width: 18px;
+  }
+  .key.space {
+    width: 200px;
+    font-size: 14px;
+  }
+  .key.enter {
+    width: 40px;
+    font-size: 12px;
   }
 }
 
