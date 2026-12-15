@@ -227,3 +227,12 @@ canvas#output_canvas {
   margin: 0;
   color: #aaa;
 }
+
+/* Visitor count after the credit (shown by visits.js once it loads) */
+.visit-count {
+  white-space: nowrap;
+}
+
+.visit-count::before {
+  content: "· ";
+}

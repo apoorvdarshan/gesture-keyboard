@@ -19,7 +19,7 @@ Gesture Keyboard is a futuristic, browser-based virtual keyboard that lets you *
 - 🖐️ Supports **multi-hand input** (gesture tracking + typing)  
 - 💡 Visual key feedback (highlight on hover/press)  
 - 📱 Fully responsive (works on desktop and mobile)  
-- 🔐 100% frontend — no backend or data tracking
+- 🔐 100% frontend — your camera feed never leaves the browser; no tracking beyond an anonymous visitor count (no cookies)
 
 ---
 
