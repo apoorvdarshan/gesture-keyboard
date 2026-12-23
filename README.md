@@ -4,7 +4,7 @@ Gesture Keyboard is a futuristic, browser-based virtual keyboard that lets you *
 
 ## 🔗 Live Preview
 
-🌐 [https://apoorvdarshan.github.io/gesture-keyboard/](https://apoorvdarshan.github.io/gesture-keyboard/)
+🌐 [https://gesture-keyboard.apoorvdarshan.com/](https://gesture-keyboard.apoorvdarshan.com/)
 
 ## 💻 Source Code
 
